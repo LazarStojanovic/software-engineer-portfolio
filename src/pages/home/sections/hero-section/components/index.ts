@@ -1,0 +1,11 @@
+export { default as QuickStat } from './quick-stat';
+export { default as BackgroundEffects } from './background-effects';
+export { default as StatusBadge } from './status-badge';
+export { default as HeroName } from './hero-name';
+export { default as HeroRole } from './hero-role';
+export { default as ValueProposition } from './value-proposition';
+export { default as CTAButtons } from './cta-buttons';
+export { default as QuickStats } from './quick-stats';
+export { default as ProfileImage } from './profile-image';
+export { default as ScrollIndicator } from './scroll-indicator';
+export { default as HeroContent } from './hero-content';

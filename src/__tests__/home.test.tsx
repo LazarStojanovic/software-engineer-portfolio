@@ -69,12 +69,12 @@ describe('Home Page', () => {
     renderHome();
     expect(screen.getByText('Frontend')).toBeInTheDocument();
     expect(screen.getByText('State & Data')).toBeInTheDocument();
-    expect(screen.getByText('Tooling & Leadership')).toBeInTheDocument();
+    expect(screen.getByText('Leadership')).toBeInTheDocument();
   });
 
-  it('renders experience teaser', () => {
+  it('renders experience section', () => {
     renderHome();
-    expect(screen.getByText('5+ years building production web applications')).toBeInTheDocument();
+    expect(screen.getByText('Career Journey')).toBeInTheDocument();
   });
 
   it('renders experience link', () => {
@@ -86,7 +86,7 @@ describe('Home Page', () => {
 
   it('renders contact CTA section', () => {
     renderHome();
-    expect(screen.getByText("Let's build something great.")).toBeInTheDocument();
+    expect(screen.getByText("Let's Build Something Great Together")).toBeInTheDocument();
     const contactCTALink = screen.getByRole('link', { name: /get in touch/i });
     expect(contactCTALink).toBeInTheDocument();
     expect(contactCTALink).toHaveAttribute('href', '/contact');
