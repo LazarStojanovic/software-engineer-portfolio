@@ -56,6 +56,78 @@ This file defines the coding standards and best practices for this React project
 - Use `React.memo()` for performance optimization when needed
 - Keep components small and focused (single responsibility)
 
+### Component Organization Rules
+
+**CRITICAL: One component per file**
+
+- **Every component must have its own folder** with the following structure:
+
+  ```
+  component-name/
+  ├── component-name.component.tsx  # Main component file
+  ├── index.tsx                     # Exports the component (export { default } from './component-name.component')
+  ├── types.ts                      # Component-specific types (if needed)
+  ├── utils.ts                      # Component-specific utilities (if needed)
+  ├── constants.ts                  # Component-specific constants (if needed)
+  └── components/                   # Child components folder (if component is complex)
+      ├── index.ts                  # Barrel export for child components
+      └── child-component-name/    # Each child component in its own folder
+          ├── child-component-name.component.tsx
+          ├── index.tsx
+          └── types.ts              # Child component types (if needed)
+  ```
+
+- **Component file naming**: Use `{component-name}.component.tsx` format
+- **Index file**: Must export the component: `export { default } from './component-name.component'`
+- **Complex components**: If a component consists of multiple child components, create a `components/` subfolder
+- **Child components**: Each child component must have its own folder following the same structure pattern
+- **Barrel exports**: Use `components/index.ts` to export all child components for cleaner imports
+- **Performance**: Use `React.memo()` for list items and frequently re-rendered components
+- **Component extraction**: Extract reusable UI patterns (background effects, cards, etc.) into separate components
+
+**Example Structure:**
+
+```
+src/pages/home/sections/ai-first-section/
+├── ai-first-section.component.tsx
+├── index.tsx
+├── types.ts
+├── constants.ts
+├── utils.ts
+└── components/
+    ├── index.ts
+    ├── section-header/
+    │   ├── section-header.component.tsx
+    │   ├── index.tsx
+    │   └── types.ts
+    ├── workflow-steps/
+    │   ├── workflow-steps.component.tsx
+    │   ├── index.tsx
+    │   └── types.ts
+    └── benefit-card/
+        ├── benefit-card.component.tsx
+        ├── index.tsx
+        └── types.ts
+```
+
+**Import Example:**
+
+```typescript
+// Main component imports child components
+import { SectionHeader, WorkflowSteps } from './components';
+
+// External files import the main component
+import AIFirstSection from './sections/ai-first-section';
+```
+
+**Best Practices:**
+
+- Extract inline components that are used multiple times or are complex
+- Use `React.memo()` for components rendered in lists
+- Extract background effects, decorative elements into separate components
+- Keep main component focused on composition, not implementation details
+- Extract constants, utilities, and types to separate files for better maintainability
+
 ### Hooks
 
 - Follow React Hooks rules (only call at top level)
@@ -209,10 +281,12 @@ src/
 
 ### File Organization
 
-- One component per file
+- **One component per file** - Each component must be in its own file
+- **Component folder structure** - Each component must have its own folder with `{name}.component.tsx`, `index.tsx`, and optional `types.ts`, `utils.ts`, `constants.ts`
+- **Complex components** - If a component has multiple child components, create a `components/` subfolder
 - Co-locate related files (component + test + types)
 - Export types from `src/types/index.ts` for shared types
-- Keep utility functions in `src/lib/utils.ts` or create specific files
+- Keep utility functions in `src/lib/utils.ts` or create component-specific `utils.ts` files
 
 ## 🔧 Git & Commit Standards
 
@@ -363,11 +437,33 @@ const { t } = useTranslation();
 
 ### Creating New Components
 
-1. Create file in appropriate directory: `src/components/my-component.tsx`
-2. Use kebab-case for filename
-3. Export component with proper types
-4. Create test file: `src/__tests__/my-component.test.tsx`
-5. Add to exports if needed
+1. **Create component folder**: `src/components/my-component/`
+2. **Create component file**: `my-component.component.tsx` (use kebab-case)
+3. **Create index file**: `index.tsx` with `export { default } from './my-component.component'`
+4. **Add types if needed**: Create `types.ts` for component-specific types
+5. **Add utils if needed**: Create `utils.ts` for component-specific utilities
+6. **Add constants if needed**: Create `constants.ts` for component-specific constants
+7. **Add child components if complex**: Create `components/` folder with child components
+8. **Export component with proper types**: Use `React.FC<Props>` type annotation
+9. **Create test file**: `src/__tests__/my-component.test.tsx`
+10. **Add to exports if needed**: Update barrel exports
+
+**Example:**
+
+```typescript
+// my-component/my-component.component.tsx
+import React from 'react';
+import type { MyComponentProps } from './types';
+
+const MyComponent: React.FC<MyComponentProps> = ({ ... }) => {
+  // component implementation
+};
+
+export default MyComponent;
+
+// my-component/index.tsx
+export { default } from './my-component.component';
+```
 
 ### Creating New Hooks
 
@@ -380,4 +476,3 @@ const { t } = useTranslation();
 ---
 
 **Remember**: These rules are enforced by ESLint, Prettier, TypeScript, and Husky hooks. The build will fail if these standards are not met.
-
