@@ -151,52 +151,48 @@
     },
     "caseStudies": {
       "0": {
-        "title": "Enterprise AI Platforma za Obuku Modela u Bankarstvu",
-        "context": "Predvodim Symphony-jevu stratešku AI-first inicijativu za isporuku bankarskih rešenja nove generacije. Vodim razvoj na dva koloseka: sofisticiranu AI platformu za obuku modela za enterprise bankarske klijente i jedinstveni dizajn sistem na nivou kompanije.",
-        "problem": "Enterprise bankarski klijenti zahtevali su robusnu platformu sposobnu za orkestraciju kompleksnih ML tokova rada uz poštovanje strogih finansijskih regulatornih zahteva. Symphony je takođe identifikovao potrebu za centralizovanim dizajn sistemom kako bi se obezbedila konzistentnost brenda i ubrzala isporuka na svim proizvodnim linijama.",
+        "title": "AI-potpomognuta aplikacija za finansijsko predviđanje",
+        "context": "Vodim frontend na AI-potpomognutom proizvodu za finansijsko predviđanje koji enterprise korisnicima pomaže da jasno vide signale i projekcije. Iste mesec kada se završio moj prethodni angažman na Symphony finansijskoj platformi, fokusirao sam se na dosledno Angular iskustvo i deljenu UI infrastrukturu koju je šira organizacija mogla da usvoji.",
+        "problem": "Tokovi predviđanja zahtevali su pouzdan, konzistentan UI sloj. Bez dokumentovane PrimeNG biblioteke i Storybook kataloga, timovi su riskirali ad hoc ekrane, neujednačenu pristupačnost i ponavljanje rada kako se proizvod i srodne inicijative razvijale.",
         "approach": [
-          "Arhitektuirao skalabilnu monorepo infrastrukturu omogućavajući ponovno korišćenje deljenog koda i nezavisne deployment pipeline-e",
-          "Pionirski uveo AI-potpomognut razvojni tok koristeći Cursor, značajno ubrzavajući brzinu isporuke",
-          "Jedini arhitekta i developer enterprise-grade UI komponentne biblioteke izgrađene na PrimeNG primitivima",
-          "Uspostavio sveobuhvatne obrasce dizajn sistema koji pokreću vizuelnu i funkcionalnu konzistentnost između projekata",
-          "Implementirao rigorozne standarde kvaliteta osiguravajući arhitekturalnu koherentnost kroz ekosistem komponenti"
+          "Bio sam zadužen za uspostavljanje UI biblioteke zasnovane na PrimeNG-u, dokumentovane u Storybook-u, kako bi obrasci, stanja i način upotrebe ostali dostupni dizajnu i inženjerstvu",
+          "Isporučio sam tu biblioteku uz aplikaciju za predviđanje koju sam podigao od nule, zatim je videlo ponovno korišćenje na još jednom projektu koji sam postavio i u dodatnim Symphony codebase-ovima na kojima nisam radio—što je potvrdilo smisao investicije u deljene primitive",
+          "Kritičan UI zaštitio sam Jest testovima radi sprečavanja regresija na finansijski osetljivim prikazima",
+          "Koristio sam Cursor sa Claude-om za bržu implementaciju i refaktoring, uz code review i standarde kao kontrolu kvaliteta pre produkcije",
+          "Svakodnevnu isporuku i prioritete vodio sam u Linear-u sa product i engineering učesnicima"
         ],
         "technicalDecisions": [
           {
-            "decision": "Najnoviji Angular sa standalone komponentama",
-            "rationale": "Moderni Angular pruža odličnu TypeScript integraciju, signale za reaktivnost i enterprise-grade alate"
+            "decision": "Angular sa PrimeNG-om za okvir aplikacije",
+            "rationale": "U skladu sa enterprise očekivanjima, jakom TypeScript ergonomijom i skupom komponenti pogodnom za guste finansijske interfejse"
           },
           {
-            "decision": "AI-first razvoj sa Cursor-om",
-            "rationale": "Cursor AI ubrzava brzinu razvoja uz održavanje kvaliteta koda kroz inteligentne predloge"
+            "decision": "Storybook kao ulaz u UI biblioteku",
+            "rationale": "Daje živi katalog PrimeNG-baziranih komponenti, ubrzava povratnu informaciju dizajn–dev i podržava ponovnu upotrebu izvan jednog repozitorijuma"
           },
           {
-            "decision": "PrimeNG-bazirana UI biblioteka",
-            "rationale": "PrimeNG nudi sveobuhvatne enterprise komponente koje se mogu prilagoditi Symphony-jevom dizajn sistemu"
+            "decision": "Jest za unit i integracione testove",
+            "rationale": "Površine za predviđanje zahtevaju predvidljivo ponašanje; automatski testovi rano hvataju regresije"
           },
           {
-            "decision": "Monorepo arhitektura",
-            "rationale": "Omogućava deljeni kod između AI platforme i UI biblioteke uz održavanje nezavisnih deployment pipeline-a"
+            "decision": "Linear za praćenje izvršenja",
+            "rationale": "Drži vidljivim cross-team opseg, bugove i prekretnice dok više projekata koristi istu biblioteku"
           }
         ],
         "outcomes": [
+          { "metric": "Biblioteka", "value": "Storybook", "description": "PrimeNG katalog" },
           {
-            "metric": "Obim",
-            "value": "2 Projekta",
-            "description": "AI Platforma + UI Biblioteka"
+            "metric": "Ponovna upotreba",
+            "value": "Više projekata",
+            "description": "Moji projekti + drugi timovi"
           },
-          { "metric": "UI Biblioteka", "value": "Solo Lead", "description": "Jedini developer" },
-          { "metric": "Pristup", "value": "AI-First", "description": "Cursor-powered razvoj" },
-          {
-            "metric": "Uticaj",
-            "value": "Cela kompanija",
-            "description": "Biblioteka korišćena na više projekata"
-          }
+          { "metric": "Kvalitet", "value": "Jest", "description": "UI sa testovima" },
+          { "metric": "Isporuka", "value": "Linear", "description": "Usklađen plan" }
         ]
       },
       "1": {
         "title": "Enterprise Platforma za Finansijske Usluge i Usklađenost",
-        "context": "Vodio frontend razvoj za kritičnu platformu finansijskih usluga koja opslužuje enterprise klijente sa kompleksnim zahtevima za vizualizaciju podataka i regulatornu usklađenost.",
+        "context": "Vodio frontend razvoj za kritičnu platformu finansijskih usluga koja opslužuje enterprise klijente sa kompleksnim zahtevima za vizualizaciju podataka i regulatornu usklađenost. Angažman je završen u oktobru 2025, kada sam prešao na Symphony inicijativu AI-potpomognutog finansijskog predviđanja.",
         "problem": "Finansijske institucije zahtevale su platformu visokih performansi sposobnu za obradu i vizualizaciju kompleksnih finansijskih skupova podataka uz obezbeđivanje stroge regulatorne usklađenosti i mogućnosti revizorskog traga.",
         "approach": [
           "Arhitektuirao robusnu Next.js osnovu sa TypeScript-om osiguravajući end-to-end type safety",
