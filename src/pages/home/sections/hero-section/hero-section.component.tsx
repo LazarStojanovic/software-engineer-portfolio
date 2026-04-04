@@ -27,6 +27,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ inView }) => {
             primaryCTAHref='/projects'
             secondaryCTALabel={t('hero.cta.secondary')}
             secondaryCTAHref='/contact'
+            cvCTALabel={t('hero.cta.downloadCv')}
             quickStats={quickStats}
           />
 

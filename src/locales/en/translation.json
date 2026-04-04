@@ -34,7 +34,8 @@
     "credibility": "6+ years · Currently at Symphony · Previously HTEC Group",
     "cta": {
       "primary": "See my work",
-      "secondary": "Let's talk"
+      "secondary": "Let's talk",
+      "downloadCv": "Download CV"
     }
   },
   "impactMetrics": {
@@ -53,7 +54,7 @@
   },
   "aiFirst": {
     "badge": "What Sets Me Apart",
-    "title": "AI-Augmented Development",
+    "title": "AI-Driven Development",
     "subtitle": "I embrace AI as a force multiplier. Using tools like Cursor, I deliver faster without sacrificing quality—spending more time on architecture, UX, and the problems that truly matter.",
     "tagline": "While others are still typing, I'm iterating.",
     "steps": {
@@ -109,7 +110,7 @@
       },
       "aifirst": {
         "title": "AI-First Era",
-        "description": "Pioneering AI-augmented development at Symphony with Cursor"
+        "description": "Pioneering AI-driven development at Symphony with Cursor"
       }
     }
   },

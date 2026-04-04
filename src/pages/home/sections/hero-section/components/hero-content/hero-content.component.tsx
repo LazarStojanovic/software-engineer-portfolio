@@ -22,6 +22,7 @@ const HeroContent: React.FC<HeroContentProps> = ({
   primaryCTAHref,
   secondaryCTALabel,
   secondaryCTAHref,
+  cvCTALabel,
   quickStats,
 }) => {
   const { animationVariants, transition } = useSectionAnimation();
@@ -43,6 +44,7 @@ const HeroContent: React.FC<HeroContentProps> = ({
         primaryHref={primaryCTAHref}
         secondaryLabel={secondaryCTALabel}
         secondaryHref={secondaryCTAHref}
+        cvLabel={cvCTALabel}
       />
       <QuickStats inView={inView} stats={quickStats} />
     </motion.div>

@@ -10,5 +10,6 @@ export interface HeroContentProps {
   primaryCTAHref: string;
   secondaryCTALabel: string;
   secondaryCTAHref: string;
+  cvCTALabel: string;
   quickStats: QuickStat[];
 }
