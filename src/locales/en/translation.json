@@ -124,6 +124,7 @@
     "featuredProject": "Featured Project",
     "aiFirst": "AI-First",
     "backToHome": "Back to Home",
+    "metaDescription": "Featured projects and case studies across healthcare, telecom, government, and fintech.",
     "projectCount": "{{count}} projects across healthcare, telecommunications, government, and fintech.",
     "confidentialityNotice": "Confidentiality Notice",
     "confidentialityText": "Project names and certain details have been obfuscated due to NDA agreements. All technical approaches and outcomes described are accurate.",
@@ -133,6 +134,7 @@
     },
     "timeline": {
       "ongoing": "Ongoing",
+      "present": "Present",
       "projectsCompleted_one": "{{count}} project completed",
       "projectsCompleted_other": "{{count}} projects completed",
       "projectsOngoing_one": "{{count}} project",
@@ -145,11 +147,13 @@
       "challenge": "Challenge",
       "approach": "Approach",
       "outcomes": "Outcomes",
-      "keyDecisions": "Key Decisions"
+      "keyDecisions": "Key Decisions",
+      "techStack": "Technologies"
     },
     "caseStudies": {
       "0": {
         "title": "AI-Driven Finance Forecast Application",
+        "role": "Frontend Lead",
         "context": "Leading frontend work on an AI-driven finance forecasting product that helps enterprise users interpret signals and projections with clarity. Starting the same month my prior Symphony financial-platform engagement wrapped, I focused on a cohesive Angular experience while standing up shared UI infrastructure the wider organization could adopt.",
         "problem": "Forecasting workflows needed a dependable, consistent UI layer. Without a documented PrimeNG-based library and Storybook catalog, teams risked one-off screens, uneven accessibility, and repeated rework as the product and adjacent initiatives evolved.",
         "approach": [
@@ -186,6 +190,7 @@
       },
       "1": {
         "title": "Enterprise Financial Services & Compliance Platform",
+        "role": "Frontend Lead",
         "context": "Led frontend development for a mission-critical financial services platform serving enterprise clients with complex data visualization and regulatory compliance requirements. The engagement concluded in October 2025, when I moved to Symphony's AI-driven finance forecasting initiative.",
         "problem": "Financial institutions required a high-performance platform capable of processing and visualizing complex financial datasets while ensuring strict regulatory compliance and audit trail capabilities.",
         "approach": [
@@ -212,6 +217,7 @@
       },
       "2": {
         "title": "Enterprise Telecommunications Infrastructure Platform",
+        "role": "Software Engineer",
         "context": "Contributed to a large-scale telecommunications platform for a Fortune 500 industry leader, enabling millions of customers to manage their services and accounts.",
         "problem": "The platform required horizontal scaling across distributed development teams while maintaining UX consistency. Legacy performance bottlenecks demanded strategic refactoring, and enterprise-grade observability was essential for 24/7 operations.",
         "approach": [
@@ -238,6 +244,7 @@
       },
       "3": {
         "title": "Healthcare Platform Architecture & Strategic Planning",
+        "role": "Frontend Lead",
         "context": "Engaged as technical lead for pre-development phase of a critical healthcare initiative, responsible for translating business requirements into actionable technical specifications.",
         "problem": "Healthcare clients required comprehensive technical roadmapping with precise effort estimation, regulatory-compliant architecture design, and budget-aligned delivery milestones before committing to development investment.",
         "approach": [
@@ -264,6 +271,7 @@
       },
       "4": {
         "title": "Unified Enterprise Operations Platform",
+        "role": "Software Engineer",
         "context": "Developed a centralized operations platform to consolidate and streamline HTEC Group's core business processes, serving 1000+ employees across multiple departments.",
         "problem": "Critical business processes including talent acquisition, financial operations, and performance management were fragmented across disparate legacy systems, causing inefficiencies and data silos.",
         "approach": [
@@ -290,6 +298,7 @@
       },
       "5": {
         "title": "Government Digital Identity Accessibility Modernization",
+        "role": "Software Engineer",
         "context": "Led accessibility transformation of a critical government digital identity system, ensuring equal access for all citizens including those with disabilities.",
         "problem": "The national identification platform failed to meet mandated WCAG 2.1 AA accessibility standards, risking legal non-compliance and excluding citizens with disabilities from essential government services.",
         "approach": [
@@ -312,6 +321,7 @@
       },
       "6": {
         "title": "Enterprise Healthcare Design System & Component Library",
+        "role": "Feature Lead",
         "context": "Architected and led development of a comprehensive design system for healthcare applications, establishing the foundation for consistent, accessible, and compliant medical software interfaces.",
         "problem": "Healthcare software demands the highest standards of accessibility and regulatory compliance. The organization lacked a unified component library, resulting in inconsistent UX and duplicated accessibility efforts across projects.",
         "approach": [
@@ -338,6 +348,7 @@
       },
       "7": {
         "title": "Enterprise Resource Management Platform",
+        "role": "Frontend Lead",
         "context": "Served as Frontend Lead for a large-scale enterprise platform over a 2-year engagement, building and mentoring a high-performing development team while driving technical excellence.",
         "problem": "The platform required experienced technical leadership to scale the frontend team, modernize legacy AngularJS codebase, and establish sustainable development practices for long-term product evolution.",
         "approach": [
@@ -365,6 +376,7 @@
       },
       "8": {
         "title": "Healthcare Administration & Analytics Dashboard",
+        "role": "Software Engineer",
         "context": "Developed a comprehensive healthcare administration platform enabling medical staff to manage patient data, generate compliance reports, and monitor system health in real-time.",
         "problem": "Healthcare administrators lacked a centralized dashboard for patient management, regulatory reporting, and operational analytics, leading to manual processes and delayed decision-making.",
         "approach": [
@@ -387,6 +399,7 @@
       },
       "9": {
         "title": "Enterprise Cloud Storage & File Management Platform",
+        "role": "Software Engineer",
         "context": "Enhanced a cloud-based file storage and collaboration platform enabling enterprise teams to securely store, share, and manage documents at scale.",
         "problem": "The platform faced user experience challenges and technical debt that hindered adoption. Strategic feature enhancements and architecture improvements were needed to meet growing enterprise demands.",
         "approach": [
@@ -408,6 +421,7 @@
       },
       "10": {
         "title": "National Healthcare Information System",
+        "role": "Software Engineer",
         "context": "Maintained and enhanced a government-operated healthcare information system serving medical institutions nationwide, ensuring continuous availability of critical patient services.",
         "problem": "The mission-critical AngularJS platform required expert maintenance to ensure 24/7 availability while carefully introducing new functionality without disrupting essential healthcare operations.",
         "approach": [
@@ -458,6 +472,66 @@
     "referencesNotice": "References Available",
     "referencesText": "Professional references from managers and colleagues available upon request.",
     "current": "Current",
+    "metaDescription": "Professional experience, roles, and career timeline.",
+    "items": {
+      "1": {
+        "role": "Software Engineer",
+        "period": "Apr 2025 - Present",
+        "location": "Remote",
+        "teamContext": "Leading frontend initiatives for enterprise clients",
+        "description": "Frontend Lead on an enterprise financial platform (through October 2025), then on an ongoing AI-driven finance forecast product. Stand up a PrimeNG UI library in Storybook reused across multiple Symphony initiatives.",
+        "achievements": [
+          "Frontend Lead for financial services and forecast initiatives",
+          "PrimeNG + Storybook UI library adopted beyond the app I bootstrapped",
+          "Angular forecast product with Jest; AI-assisted delivery with Cursor and Claude",
+          "Delivery tracked in Linear with cross-functional stakeholders"
+        ],
+        "highlights": [
+          { "metric": "role", "value": "Frontend Lead", "icon": "Crown" },
+          { "metric": "projects", "value": "Forecast + FS", "icon": "Briefcase" },
+          { "metric": "focus", "value": "AI & Fintech", "icon": "Sparkles" }
+        ]
+      },
+      "2": {
+        "role": "Software Engineer",
+        "period": "Jun 2020 - Apr 2025",
+        "location": "Serbia",
+        "teamContext": "Progressed from Developer to Frontend Lead over 5 years",
+        "description": "Worked across multiple high-impact projects in healthcare, telecommunications, and government sectors. Progressed from developer to Frontend Lead, mentoring teams and driving technical decisions.",
+        "achievements": [
+          "Led a team of up to 8 frontend developers",
+          "Developed complete UI library using Radix for healthcare applications",
+          "Upgraded projects to modern accessibility standards with third-party certification",
+          "Managed major telecommunications project with micro-frontend architecture (Piral)",
+          "Conducted 20+ Angular interviews and contributed to HTEC Angular roadmap",
+          "Mentored up to 5 junior developers and interns simultaneously"
+        ],
+        "highlights": [
+          { "metric": "team size", "value": "8 Developers", "icon": "Users" },
+          { "metric": "duration", "value": "5 Years", "icon": "Calendar" },
+          { "metric": "mentees", "value": "5+ Juniors", "icon": "GraduationCap" },
+          { "metric": "interviews", "value": "20+ Conducted", "icon": "MessageSquare" }
+        ]
+      },
+      "3": {
+        "role": "Software Engineer - Contractor",
+        "period": "Mar 2022 - May 2024",
+        "location": "Remote",
+        "teamContext": "Concurrent contract work alongside HTEC full-time position",
+        "description": "Contract work across cloud storage, government healthcare, and admin panel projects. Focused on feature development, bug fixing, and integrating reporting tools.",
+        "achievements": [
+          "Enhanced and refactored cloud storage application features",
+          "Maintained government medical project and implemented new functionality",
+          "Complete setup and development of admin panel with Jasper reports integration",
+          "Design improvements and comprehensive bug fixing"
+        ],
+        "highlights": [
+          { "metric": "type", "value": "Contract", "icon": "FileText" },
+          { "metric": "projects", "value": "3 Delivered", "icon": "CheckCircle" },
+          { "metric": "duration", "value": "2+ Years", "icon": "Clock" }
+        ]
+      }
+    },
     "employmentType": {
       "fullTime": "Full-time",
       "contract": "Contract"
@@ -502,6 +576,43 @@
   "contact": {
     "headline": "Let's build something great.",
     "cta": "Get in touch",
+    "metaDescription": "Get in touch for collaboration or opportunities.",
+    "backToHome": "Back to Home",
+    "intro": "I'm always interested in hearing about new projects, opportunities, or just having a conversation about technology.",
+    "form": {
+      "title": "Send a Message",
+      "description": "Fill out the form below and I'll get back to you as soon as possible.",
+      "successTitle": "Message Sent!",
+      "successBody": "Thanks for reaching out. I'll get back to you soon.",
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "fields": {
+        "name": {
+          "label": "Name",
+          "placeholder": "Your name"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "you@example.com"
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Tell me about your project or opportunity..."
+        }
+      }
+    },
+    "social": {
+      "title": "Connect with me",
+      "intro": "Prefer to reach out directly? Find me on these platforms.",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "email": "Email"
+    },
+    "status": {
+      "title": "Current Status",
+      "open": "Open to opportunities",
+      "note": "Looking for senior frontend roles at product-focused companies."
+    },
     "errors": {
       "notConfigured": "Contact form is not configured. Add EmailJS keys to your environment.",
       "sendFailed": "Could not send your message. Please try again or email me directly.",

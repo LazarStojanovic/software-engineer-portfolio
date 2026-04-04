@@ -21,6 +21,12 @@ import { Separator } from '@/components/ui/separator';
 
 import type { ExperienceItem, ExperienceHighlight } from '@/types';
 
+import {
+  getExperienceAchievements,
+  getExperienceDescription,
+  getExperienceHighlights,
+} from '../../experience-copy';
+
 interface ExpandedContentProps {
   experience: ExperienceItem;
   prefersReducedMotion: boolean;
@@ -42,6 +48,10 @@ const iconMap: Record<string, React.ReactNode> = {
 
 const ExpandedContent: React.FC<ExpandedContentProps> = ({ experience, prefersReducedMotion }) => {
   const { t } = useTranslation();
+  const { id } = experience;
+  const highlights = getExperienceHighlights(t, id);
+  const description = getExperienceDescription(t, id);
+  const achievements = getExperienceAchievements(t, id);
 
   return (
     <motion.div
@@ -53,20 +63,14 @@ const ExpandedContent: React.FC<ExpandedContentProps> = ({ experience, prefersRe
       <Separator />
       <CardContent className='p-4 space-y-5'>
         {/* Key Highlights */}
-        <HighlightsSection
-          highlights={experience.highlights}
-          label={t('experience.details.highlights')}
-        />
+        <HighlightsSection highlights={highlights} label={t('experience.details.highlights')} />
 
         {/* Description */}
-        <DescriptionSection
-          description={experience.description}
-          label={t('experience.details.overview')}
-        />
+        <DescriptionSection description={description} label={t('experience.details.overview')} />
 
         {/* Achievements */}
         <AchievementsSection
-          achievements={experience.achievements}
+          achievements={achievements}
           label={t('experience.details.achievements')}
         />
 
@@ -105,9 +109,7 @@ const HighlightsSection: React.FC<HighlightsSectionProps> = ({ highlights, label
           <span className='text-primary'>{iconMap[highlight.icon ?? 'CheckCircle']}</span>
           <div>
             <span className='font-semibold text-primary'>{highlight.value}</span>
-            <span className='text-sm text-muted-foreground ml-1'>
-              {highlight.metric.toLowerCase()}
-            </span>
+            <span className='text-sm text-muted-foreground ml-1'>{highlight.metric}</span>
           </div>
         </div>
       ))}

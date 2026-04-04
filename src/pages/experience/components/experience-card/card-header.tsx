@@ -7,6 +7,13 @@ import { Badge } from '@/components/ui/badge';
 
 import type { ExperienceItem } from '@/types';
 
+import {
+  getExperienceLocation,
+  getExperiencePeriod,
+  getExperienceRole,
+  getExperienceTeamContext,
+} from '../../experience-copy';
+
 interface CardHeaderProps {
   experience: ExperienceItem;
   isExpanded: boolean;
@@ -21,6 +28,11 @@ const CardHeader: React.FC<CardHeaderProps> = ({
   isContract,
 }) => {
   const { t } = useTranslation();
+  const { id } = experience;
+  const role = getExperienceRole(t, id);
+  const period = getExperiencePeriod(t, id);
+  const location = getExperienceLocation(t, id);
+  const teamContext = getExperienceTeamContext(t, id);
 
   const accentClass = isCurrent
     ? 'text-primary'
@@ -46,7 +58,7 @@ const CardHeader: React.FC<CardHeaderProps> = ({
             {/* Period */}
             <div className='flex items-center gap-2 mb-2 text-xs'>
               <Calendar className={`h-3.5 w-3.5 ${accentClass}`} />
-              <span className={`font-semibold ${accentClass}`}>{experience.period}</span>
+              <span className={`font-semibold ${accentClass}`}>{period}</span>
               {isCurrent && (
                 <span className='flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary/10 text-primary text-xs font-medium'>
                   <Sparkles className='h-3 w-3' />
@@ -64,22 +76,22 @@ const CardHeader: React.FC<CardHeaderProps> = ({
                 {experience.company}
               </div>
               <Badge variant='outline' className='text-xs'>
-                {experience.role}
+                {role}
               </Badge>
               <div className='flex items-center gap-1 text-xs text-muted-foreground'>
                 <MapPin className='h-3 w-3' />
-                {experience.location}
+                {location}
               </div>
             </div>
 
             {/* Team Context (if available) */}
-            {experience.teamContext && (
-              <p className='text-sm text-muted-foreground mb-2'>{experience.teamContext}</p>
-            )}
+            {teamContext ? (
+              <p className='text-sm text-muted-foreground mb-2'>{teamContext}</p>
+            ) : null}
 
             {/* Role Title as main heading */}
             <CardTitle className='text-base md:text-lg mb-3 group-hover/card:text-primary transition-colors'>
-              {experience.role} @ {experience.company}
+              {role} @ {experience.company}
             </CardTitle>
 
             {/* Tech stack preview (collapsed only) */}

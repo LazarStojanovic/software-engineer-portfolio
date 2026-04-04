@@ -86,19 +86,23 @@ const Contact: React.FC = () => {
     }
   };
 
-  const socialLinks = [
+  const socialLinks: {
+    nameKey: 'github' | 'linkedin' | 'email';
+    url: string;
+    icon: typeof Github;
+  }[] = [
     {
-      name: 'GitHub',
+      nameKey: 'github',
       url: 'https://github.com',
       icon: Github,
     },
     {
-      name: 'LinkedIn',
+      nameKey: 'linkedin',
       url: 'https://www.linkedin.com/in/lazar-stojanovic-7409051ba',
       icon: Linkedin,
     },
     {
-      name: 'Email',
+      nameKey: 'email',
       url: 'mailto:stojanovic.lazar.lazar@gmail.com',
       icon: Mail,
     },
@@ -110,7 +114,7 @@ const Contact: React.FC = () => {
         <title>
           {t('nav.contact')} - {t('hero.name')}
         </title>
-        <meta name='description' content='Get in touch for collaboration or opportunities' />
+        <meta name='description' content={t('contact.metaDescription')} />
       </Helmet>
 
       <div className='min-h-screen pt-24 pb-16 bg-background'>
@@ -123,15 +127,12 @@ const Contact: React.FC = () => {
             <Button asChild variant='ghost' className='mb-8'>
               <Link to='/'>
                 <ArrowLeft className='mr-2 h-4 w-4' />
-                Back to Home
+                {t('contact.backToHome')}
               </Link>
             </Button>
 
             <h1 className='page-title text-foreground mb-4'>{t('contact.headline')}</h1>
-            <p className='text-xl text-muted-foreground mb-12 max-w-2xl'>
-              I'm always interested in hearing about new projects, opportunities, or just having a
-              conversation about technology.
-            </p>
+            <p className='text-xl text-muted-foreground mb-12 max-w-2xl'>{t('contact.intro')}</p>
           </motion.div>
 
           <div className='grid md:grid-cols-2 gap-12 max-w-5xl'>
@@ -143,10 +144,8 @@ const Contact: React.FC = () => {
             >
               <Card>
                 <CardHeader>
-                  <CardTitle>Send a Message</CardTitle>
-                  <CardDescription>
-                    Fill out the form below and I'll get back to you as soon as possible.
-                  </CardDescription>
+                  <CardTitle>{t('contact.form.title')}</CardTitle>
+                  <CardDescription>{t('contact.form.description')}</CardDescription>
                 </CardHeader>
                 <CardContent>
                   {isSubmitted ? (
@@ -156,10 +155,10 @@ const Contact: React.FC = () => {
                       className='text-center py-8'
                     >
                       <CheckCircle className='h-12 w-12 text-green-500 mx-auto mb-4' />
-                      <h3 className='text-xl font-semibold mb-2'>Message Sent!</h3>
-                      <p className='text-muted-foreground'>
-                        Thanks for reaching out. I'll get back to you soon.
-                      </p>
+                      <h3 className='text-xl font-semibold mb-2'>
+                        {t('contact.form.successTitle')}
+                      </h3>
+                      <p className='text-muted-foreground'>{t('contact.form.successBody')}</p>
                     </motion.div>
                   ) : (
                     <form onSubmit={handleSubmit} className='space-y-4'>
@@ -172,34 +171,34 @@ const Contact: React.FC = () => {
                         </p>
                       ) : null}
                       <div className='space-y-2'>
-                        <Label htmlFor='name'>Name</Label>
+                        <Label htmlFor='name'>{t('contact.form.fields.name.label')}</Label>
                         <Input
                           id='name'
                           name='name'
-                          placeholder='Your name'
+                          placeholder={t('contact.form.fields.name.placeholder')}
                           required
                           disabled={isSubmitting}
                         />
                       </div>
 
                       <div className='space-y-2'>
-                        <Label htmlFor='email'>Email</Label>
+                        <Label htmlFor='email'>{t('contact.form.fields.email.label')}</Label>
                         <Input
                           id='email'
                           name='email'
                           type='email'
-                          placeholder='you@example.com'
+                          placeholder={t('contact.form.fields.email.placeholder')}
                           required
                           disabled={isSubmitting}
                         />
                       </div>
 
                       <div className='space-y-2'>
-                        <Label htmlFor='message'>Message</Label>
+                        <Label htmlFor='message'>{t('contact.form.fields.message.label')}</Label>
                         <Textarea
                           id='message'
                           name='message'
-                          placeholder='Tell me about your project or opportunity...'
+                          placeholder={t('contact.form.fields.message.placeholder')}
                           rows={5}
                           required
                           disabled={isSubmitting}
@@ -208,11 +207,11 @@ const Contact: React.FC = () => {
 
                       <Button type='submit' className='w-full' disabled={isSubmitting}>
                         {isSubmitting ? (
-                          'Sending...'
+                          t('contact.form.submitting')
                         ) : (
                           <>
                             <Send className='mr-2 h-4 w-4' />
-                            Send Message
+                            {t('contact.form.submit')}
                           </>
                         )}
                       </Button>
@@ -230,41 +229,37 @@ const Contact: React.FC = () => {
               className='space-y-8'
             >
               <div>
-                <h2 className='text-2xl font-semibold mb-4'>Connect with me</h2>
-                <p className='text-muted-foreground mb-6'>
-                  Prefer to reach out directly? Find me on these platforms.
-                </p>
+                <h2 className='text-2xl font-semibold mb-4'>{t('contact.social.title')}</h2>
+                <p className='text-muted-foreground mb-6'>{t('contact.social.intro')}</p>
 
                 <div className='space-y-4'>
                   {socialLinks.map(link => (
                     <a
-                      key={link.name}
+                      key={link.nameKey}
                       href={link.url}
-                      target='_blank'
-                      rel='noopener noreferrer'
+                      target={link.nameKey === 'email' ? undefined : '_blank'}
+                      rel={link.nameKey === 'email' ? undefined : 'noopener noreferrer'}
                       className='flex items-center gap-4 p-4 rounded-2xl border border-border bg-card hover:bg-accent transition-colors group'
                     >
                       <div className='w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors'>
                         <link.icon className='h-5 w-5 text-primary' />
                       </div>
-                      <span className='font-medium'>{link.name}</span>
+                      <span className='font-medium'>{t(`contact.social.${link.nameKey}`)}</span>
                     </a>
                   ))}
                 </div>
               </div>
 
               <div className='bg-muted/50 rounded-2xl p-6 border border-border'>
-                <h3 className='font-semibold mb-2'>Current Status</h3>
+                <h3 className='font-semibold mb-2'>{t('contact.status.title')}</h3>
                 <div className='flex items-center gap-2'>
                   <span className='relative flex h-3 w-3'>
                     <span className='animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75' />
                     <span className='relative inline-flex rounded-full h-3 w-3 bg-green-500' />
                   </span>
-                  <span className='text-muted-foreground'>Open to opportunities</span>
+                  <span className='text-muted-foreground'>{t('contact.status.open')}</span>
                 </div>
-                <p className='text-sm text-muted-foreground mt-2'>
-                  Looking for senior frontend roles at product-focused companies.
-                </p>
+                <p className='text-sm text-muted-foreground mt-2'>{t('contact.status.note')}</p>
               </div>
             </motion.div>
           </div>

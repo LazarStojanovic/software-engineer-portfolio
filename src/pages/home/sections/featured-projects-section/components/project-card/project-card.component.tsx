@@ -13,6 +13,7 @@ import type { ProjectCardProps } from './types';
 const ProjectCard: React.FC<ProjectCardProps> = ({
   project,
   title,
+  role,
   problem,
   isAIFirst,
   index,
@@ -36,7 +37,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
           }`}
         >
           <CardHeader>
-            <ProjectBadges role={project.role} isAIFirst={isAIFirst} />
+            <ProjectBadges role={role} isAIFirst={isAIFirst} />
             <CardTitle className='text-xl group-hover:text-primary transition-colors'>
               {title}
             </CardTitle>

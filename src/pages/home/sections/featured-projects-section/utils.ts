@@ -8,6 +8,9 @@ import { AI_FIRST_PROJECT_IDS } from './constants';
 export const getTranslatedTitle = (t: TFunction, projectId: string): string =>
   t(`projects.caseStudies.${projectId}.title`);
 
+export const getTranslatedRole = (t: TFunction, projectId: string): string =>
+  t(`projects.caseStudies.${projectId}.role`);
+
 /**
  * Gets the translated problem description for a project (first sentence only).
  */

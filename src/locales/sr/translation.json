@@ -124,6 +124,7 @@
     "featuredProject": "Istaknuti projekat",
     "aiFirst": "AI-First",
     "backToHome": "Nazad na početnu",
+    "metaDescription": "Istaknuti projekti i case studije iz zdravstva, telekoma, javnog sektora i fintech-a.",
     "projectCount": "{{count}} projekata iz oblasti zdravstva, telekomunikacija, javne uprave i fintech-a.",
     "confidentialityNotice": "Napomena o poverljivosti",
     "confidentialityText": "Nazivi projekata i određeni detalji su izmenjeni zbog NDA ugovora. Svi opisani tehnički pristupi i rezultati su tačni.",
@@ -133,6 +134,7 @@
     },
     "timeline": {
       "ongoing": "U toku",
+      "present": "Danas",
       "projectsCompleted_one": "{{count}} projekat završen",
       "projectsCompleted_few": "{{count}} projekta završena",
       "projectsCompleted_other": "{{count}} projekata završeno",
@@ -147,11 +149,13 @@
       "challenge": "Izazov",
       "approach": "Pristup",
       "outcomes": "Rezultati",
-      "keyDecisions": "Ključne odluke"
+      "keyDecisions": "Ključne odluke",
+      "techStack": "Tehnologije"
     },
     "caseStudies": {
       "0": {
         "title": "AI-potpomognuta aplikacija za finansijsko predviđanje",
+        "role": "Frontend Lead",
         "context": "Vodim frontend na AI-potpomognutom proizvodu za finansijsko predviđanje koji enterprise korisnicima pomaže da jasno vide signale i projekcije. Iste mesec kada se završio moj prethodni angažman na Symphony finansijskoj platformi, fokusirao sam se na dosledno Angular iskustvo i deljenu UI infrastrukturu koju je šira organizacija mogla da usvoji.",
         "problem": "Tokovi predviđanja zahtevali su pouzdan, konzistentan UI sloj. Bez dokumentovane PrimeNG biblioteke i Storybook kataloga, timovi su riskirali ad hoc ekrane, neujednačenu pristupačnost i ponavljanje rada kako se proizvod i srodne inicijative razvijale.",
         "approach": [
@@ -192,6 +196,7 @@
       },
       "1": {
         "title": "Enterprise Platforma za Finansijske Usluge i Usklađenost",
+        "role": "Frontend Lead",
         "context": "Vodio frontend razvoj za kritičnu platformu finansijskih usluga koja opslužuje enterprise klijente sa kompleksnim zahtevima za vizualizaciju podataka i regulatornu usklađenost. Angažman je završen u oktobru 2025, kada sam prešao na Symphony inicijativu AI-potpomognutog finansijskog predviđanja.",
         "problem": "Finansijske institucije zahtevale su platformu visokih performansi sposobnu za obradu i vizualizaciju kompleksnih finansijskih skupova podataka uz obezbeđivanje stroge regulatorne usklađenosti i mogućnosti revizorskog traga.",
         "approach": [
@@ -222,6 +227,7 @@
       },
       "2": {
         "title": "Enterprise Telekomunikaciona Infrastrukturna Platforma",
+        "role": "Softverski inženjer",
         "context": "Doprineo velikoj telekomunikacionoj platformi za Fortune 500 industrijskog lidera, omogućavajući milionima korisnika da upravljaju svojim uslugama i nalozima.",
         "problem": "Platforma je zahtevala horizontalno skaliranje preko distribuiranih razvojnih timova uz održavanje UX konzistentnosti. Nasleđena uska grla performansi zahtevala su strateški refaktoring, a enterprise-grade observability bio je neophodan za 24/7 operacije.",
         "approach": [
@@ -248,6 +254,7 @@
       },
       "3": {
         "title": "Arhitektura Healthcare Platforme i Strateško Planiranje",
+        "role": "Frontend Lead",
         "context": "Angažovan kao tehnički lead za pred-razvojnu fazu kritične healthcare inicijative, odgovoran za prevođenje poslovnih zahteva u konkretne tehničke specifikacije.",
         "problem": "Healthcare klijenti zahtevali su sveobuhvatno tehničko mapiranje puta sa preciznom procenom napora, regulatorno usklađen dizajn arhitekture i budžetski usklađene prekretnice isporuke pre nego što se obavežu na razvojnu investiciju.",
         "approach": [
@@ -274,6 +281,7 @@
       },
       "4": {
         "title": "Jedinstvena Enterprise Operativna Platforma",
+        "role": "Softverski inženjer",
         "context": "Razvio centralizovanu operativnu platformu za konsolidaciju i unapređenje osnovnih poslovnih procesa HTEC Grupe, opslužujući 1000+ zaposlenih kroz više odeljenja.",
         "problem": "Kritični poslovni procesi uključujući akviziciju talenata, finansijske operacije i upravljanje performansama bili su fragmentirani preko disparatnih nasleđenih sistema, uzrokujući neefikasnosti i silose podataka.",
         "approach": [
@@ -304,6 +312,7 @@
       },
       "5": {
         "title": "Modernizacija Pristupačnosti Vladine Digitalne Identifikacije",
+        "role": "Softverski inženjer",
         "context": "Vodio transformaciju pristupačnosti kritičnog vladinog sistema digitalne identifikacije, osiguravajući jednak pristup za sve građane uključujući osobe sa invaliditetom.",
         "problem": "Nacionalna identifikaciona platforma nije ispunjavala obavezne WCAG 2.1 AA standarde pristupačnosti, rizikujući pravnu neusklađenost i isključujući građane sa invaliditetom iz esencijalnih vladinih usluga.",
         "approach": [
@@ -330,6 +339,7 @@
       },
       "6": {
         "title": "Enterprise Healthcare Dizajn Sistem i Komponentna Biblioteka",
+        "role": "Feature Lead",
         "context": "Arhitektuirao i vodio razvoj sveobuhvatnog dizajn sistema za healthcare aplikacije, uspostavljajući temelj za konzistentne, pristupačne i usklađene medicinske softverske interfejse.",
         "problem": "Healthcare softver zahteva najviše standarde pristupačnosti i regulatorne usklađenosti. Organizaciji je nedostajala jedinstvena komponentna biblioteka, što je rezultiralo nekonzistentnim UX-om i dupliranim naporima pristupačnosti kroz projekte.",
         "approach": [
@@ -360,6 +370,7 @@
       },
       "7": {
         "title": "Enterprise Platforma za Upravljanje Resursima",
+        "role": "Frontend Lead",
         "context": "Služio kao Frontend Lead za veliku enterprise platformu tokom dvogodišnjeg angažmana, gradeći i mentorišući visoko-performantni razvojni tim dok sam vodio tehničku izvrsnost.",
         "problem": "Platforma je zahtevala iskusno tehničko liderstvo za skaliranje frontend tima, modernizaciju nasleđenog AngularJS codebase-a i uspostavljanje održivih razvojnih praksi za dugoročnu evoluciju proizvoda.",
         "approach": [
@@ -387,6 +398,7 @@
       },
       "8": {
         "title": "Healthcare Administracioni i Analitički Dashboard",
+        "role": "Softverski inženjer",
         "context": "Razvio sveobuhvatnu healthcare administrativnu platformu omogućavajući medicinskom osoblju da upravlja podacima pacijenata, generiše izveštaje o usklađenosti i prati zdravlje sistema u realnom vremenu.",
         "problem": "Healthcare administratorima nedostajao je centralizovani dashboard za upravljanje pacijentima, regulatorno izveštavanje i operativnu analitiku, što je vodilo ručnim procesima i odloženom donošenju odluka.",
         "approach": [
@@ -409,6 +421,7 @@
       },
       "9": {
         "title": "Enterprise Cloud Storage i Platforma za Upravljanje Fajlovima",
+        "role": "Softverski inženjer",
         "context": "Unapređivao cloud-baziranu platformu za skladištenje fajlova i saradnju omogućavajući enterprise timovima da bezbedno skladište, dele i upravljaju dokumentima na skali.",
         "problem": "Platforma se suočavala sa izazovima korisničkog iskustva i tehničkim dugom koji su ometali usvajanje. Strateška unapređenja funkcionalnosti i poboljšanja arhitekture bila su potrebna da se zadovolje rastući enterprise zahtevi.",
         "approach": [
@@ -430,6 +443,7 @@
       },
       "10": {
         "title": "Nacionalni Healthcare Informacioni Sistem",
+        "role": "Softverski inženjer",
         "context": "Održavao i unapređivao vladin healthcare informacioni sistem koji opslužuje medicinske institucije širom zemlje, osiguravajući kontinuiranu dostupnost kritičnih usluga za pacijente.",
         "problem": "Kritična AngularJS platforma zahtevala je ekspertsko održavanje da se osigura 24/7 dostupnost dok se pažljivo uvode nove funkcionalnosti bez ometanja esencijalnih healthcare operacija.",
         "approach": [
@@ -480,6 +494,66 @@
     "referencesNotice": "Reference dostupne",
     "referencesText": "Profesionalne reference od menadžera i kolega dostupne na zahtev.",
     "current": "Trenutno",
+    "metaDescription": "Profesionalno iskustvo, uloge i vremenska linija karijere.",
+    "items": {
+      "1": {
+        "role": "Softverski inženjer",
+        "period": "Apr 2025 - danas",
+        "location": "Remote",
+        "teamContext": "Vođenje frontend inicijativa za enterprise klijente",
+        "description": "Frontend Lead na enterprise finansijskoj platformi (do oktobra 2025), zatim na AI-potpomognutom proizvodu za finansijsko predviđanje. Postavio PrimeNG UI biblioteku u Storybook-u koja se ponovo koristi u više Symphony inicijativa.",
+        "achievements": [
+          "Frontend Lead za finansijske servise i inicijative predviđanja",
+          "PrimeNG + Storybook UI biblioteka usvojena i van aplikacije koju sam podigao",
+          "Angular proizvod za predviđanje sa Jest-om; AI-potpomognuta isporuka sa Cursor-om i Claude-om",
+          "Isporuka praćena u Linear-u sa product i engineering učesnicima"
+        ],
+        "highlights": [
+          { "metric": "uloga", "value": "Frontend Lead", "icon": "Crown" },
+          { "metric": "projekti", "value": "Forecast + FS", "icon": "Briefcase" },
+          { "metric": "fokus", "value": "AI i fintech", "icon": "Sparkles" }
+        ]
+      },
+      "2": {
+        "role": "Softverski inženjer",
+        "period": "Jun 2020 - Apr 2025",
+        "location": "Srbija",
+        "teamContext": "Napredak od developera do Frontend Lead-a tokom 5 godina",
+        "description": "Radio na više visokouticajnih projekata u zdravstvu, telekomunikacijama i javnom sektoru. Napredovao od developera do Frontend Lead-a, sa mentorstvom timova i vođenjem tehničkih odluka.",
+        "achievements": [
+          "Vodio tim do 8 frontend developera",
+          "Razvio kompletnu UI biblioteku sa Radix-om za healthcare aplikacije",
+          "Unapredio projekte do modernih standarda pristupačnosti sa sertifikacijom treće strane",
+          "Upravljao velikim telekom projektom sa micro-frontend arhitekturom (Piral)",
+          "Sproveo 20+ Angular intervjua i doprineo HTEC Angular roadmap-u",
+          "Mentorisao do 5 junior developera i interna istovremeno"
+        ],
+        "highlights": [
+          { "metric": "veličina tima", "value": "8 developera", "icon": "Users" },
+          { "metric": "trajanje", "value": "5 godina", "icon": "Calendar" },
+          { "metric": "mentori", "value": "5+ juniora", "icon": "GraduationCap" },
+          { "metric": "intervjui", "value": "20+ sprovedenih", "icon": "MessageSquare" }
+        ]
+      },
+      "3": {
+        "role": "Softverski inženjer - ugovorac",
+        "period": "Mar 2022 - Maj 2024",
+        "location": "Remote",
+        "teamContext": "Ugovorni rad paralelno sa punim radnim vremenom u HTEC-u",
+        "description": "Ugovorni rad na cloud skladištu, vladinom healthcare sistemu i admin panelu. Fokus na razvoj funkcionalnosti, ispravke grešaka i integraciju alata za izveštaje.",
+        "achievements": [
+          "Unapređenje i refaktorisanje funkcionalnosti cloud storage aplikacije",
+          "Održavanje vladinog medicinskog projekta i nove funkcionalnosti",
+          "Kompletno postavljanje i razvoj admin panela sa Jasper izveštajima",
+          "Poboljšanja dizajna i sveobuhvatno ispravljanje grešaka"
+        ],
+        "highlights": [
+          { "metric": "tip", "value": "Ugovor", "icon": "FileText" },
+          { "metric": "projekti", "value": "3 isporučena", "icon": "CheckCircle" },
+          { "metric": "trajanje", "value": "2+ godine", "icon": "Clock" }
+        ]
+      }
+    },
     "employmentType": {
       "fullTime": "Puno radno vreme",
       "contract": "Ugovor"
@@ -524,6 +598,43 @@
   "contact": {
     "headline": "Hajde da napravimo nešto odlično.",
     "cta": "Kontaktiraj me",
+    "metaDescription": "Javite se radi saradnje ili novih prilika.",
+    "backToHome": "Nazad na početnu",
+    "intro": "Uvek me zanimaju novi projekti, prilike ili jednostavno razgovor o tehnologiji.",
+    "form": {
+      "title": "Pošalji poruku",
+      "description": "Popuni formu ispod i javiću ti se što pre.",
+      "successTitle": "Poruka je poslata!",
+      "successBody": "Hvala što si se javio. Odgovoriću uskoro.",
+      "submit": "Pošalji poruku",
+      "submitting": "Šaljem...",
+      "fields": {
+        "name": {
+          "label": "Ime",
+          "placeholder": "Tvoje ime"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "ti@primer.com"
+        },
+        "message": {
+          "label": "Poruka",
+          "placeholder": "Reci mi o projektu ili prilici..."
+        }
+      }
+    },
+    "social": {
+      "title": "Poveži se sa mnom",
+      "intro": "Radije direktno? Nađi me na ovim platformama.",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "email": "Email"
+    },
+    "status": {
+      "title": "Trenutni status",
+      "open": "Otvoren za prilike",
+      "note": "Tražim seniorske frontend uloge u kompanijama fokusiranim na proizvod."
+    },
     "errors": {
       "notConfigured": "Kontakt forma nije podešena. Dodaj EmailJS ključeve u okruženje.",
       "sendFailed": "Poruka nije poslata. Pokušaj ponovo ili mi piši direktno na email.",

@@ -47,7 +47,7 @@ const ExpandedContent: React.FC<ExpandedContentProps> = ({
           label={t('projects.details.keyDecisions')}
         />
 
-        <TechStackFull techStack={techStack} />
+        <TechStackFull techStack={techStack} label={t('projects.details.techStack')} />
       </CardContent>
     </motion.div>
   );
@@ -147,13 +147,16 @@ const DecisionsSection: React.FC<DecisionsSectionProps> = ({ decisions, label })
 );
 
 // Full tech stack
-const TechStackFull: React.FC<{ techStack: string[] }> = ({ techStack }) => (
-  <div className='flex flex-wrap gap-2 pt-2'>
-    {techStack.map(tech => (
-      <Badge key={tech} variant='outline'>
-        {tech}
-      </Badge>
-    ))}
+const TechStackFull: React.FC<{ techStack: string[]; label: string }> = ({ techStack, label }) => (
+  <div>
+    <SectionHeader label={label} />
+    <div className='flex flex-wrap gap-2 pt-1'>
+      {techStack.map(tech => (
+        <Badge key={tech} variant='outline'>
+          {tech}
+        </Badge>
+      ))}
+    </div>
   </div>
 );
 

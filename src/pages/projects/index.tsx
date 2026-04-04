@@ -61,7 +61,7 @@ const Projects: React.FC = () => {
         <title>
           {t('projects.title')} - {t('hero.name')}
         </title>
-        <meta name='description' content='Featured projects and case studies' />
+        <meta name='description' content={t('projects.metaDescription')} />
       </Helmet>
 
       <div className='min-h-screen pt-24 pb-16 bg-background'>
