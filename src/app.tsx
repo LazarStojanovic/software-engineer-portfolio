@@ -6,6 +6,7 @@ import ErrorBoundary from '@/components/error-boundary';
 import Loading from '@/components/loading';
 import Navbar from '@/components/navbar';
 import Footer from '@/components/footer';
+import ScrollToTop from '@/components/scroll-to-top';
 
 import { LanguageProvider } from '@/context/language-context';
 import { ThemeProvider } from '@/context/theme-context';
@@ -24,6 +25,7 @@ const App: React.FC = () => {
         <ThemeProvider>
           <LanguageProvider>
             <Router>
+              <ScrollToTop />
               <div className='min-h-screen bg-background transition-colors duration-300 overflow-x-hidden flex flex-col'>
                 <Navbar />
                 <main id='main-content' className='flex-1'>

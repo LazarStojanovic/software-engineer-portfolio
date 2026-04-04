@@ -509,7 +509,12 @@
   },
   "contact": {
     "headline": "Let's build something great.",
-    "cta": "Get in touch"
+    "cta": "Get in touch",
+    "errors": {
+      "notConfigured": "Contact form is not configured. Add EmailJS keys to your environment.",
+      "sendFailed": "Could not send your message. Please try again or email me directly.",
+      "rateLimited": "Please wait a minute before sending another message from this browser."
+    }
   },
   "footer": {
     "copyright": "© 2025 Lazar Stojanović",

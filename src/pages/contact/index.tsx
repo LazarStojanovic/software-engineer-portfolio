@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import emailjs, { EmailJSResponseStatus } from '@emailjs/browser';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
@@ -11,23 +12,78 @@ import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 
+/** Min time between sends per browser (localStorage). Not a server-side per-user cap. */
+const CONTACT_FORM_EMAILJS_THROTTLE_MS = 60_000;
+
+const getEmailJsEnv = (): {
+  publicKey: string;
+  serviceId: string;
+  templateId: string;
+} | null => {
+  const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY?.trim();
+  const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID?.trim();
+  const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID?.trim();
+  if (!publicKey || !serviceId || !templateId) {
+    return null;
+  }
+  return { publicKey, serviceId, templateId };
+};
+
 const Contact: React.FC = () => {
   const { t } = useTranslation();
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
 
   const prefersReducedMotion =
     typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>): void => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>): Promise<void> => {
     e.preventDefault();
-    setIsSubmitting(true);
+    setSubmitError(null);
 
-    // Simulate form submission
-    setTimeout(() => {
-      setIsSubmitting(false);
+    const config = getEmailJsEnv();
+    if (!config) {
+      setSubmitError(t('contact.errors.notConfigured'));
+      return;
+    }
+
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+    const fromName = String(formData.get('name') ?? '').trim();
+    const fromEmail = String(formData.get('email') ?? '').trim();
+    const message = String(formData.get('message') ?? '').trim();
+
+    setIsSubmitting(true);
+    try {
+      await emailjs.send(
+        config.serviceId,
+        config.templateId,
+        {
+          from_name: fromName,
+          from_email: fromEmail,
+          message,
+        },
+        {
+          publicKey: config.publicKey,
+          blockHeadless: true,
+          limitRate: {
+            id: 'portfolio-contact',
+            throttle: CONTACT_FORM_EMAILJS_THROTTLE_MS,
+          },
+        }
+      );
       setIsSubmitted(true);
-    }, 1000);
+      form.reset();
+    } catch (err: unknown) {
+      if (err instanceof EmailJSResponseStatus && err.status === 429) {
+        setSubmitError(t('contact.errors.rateLimited'));
+      } else {
+        setSubmitError(t('contact.errors.sendFailed'));
+      }
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const socialLinks = [
@@ -107,6 +163,14 @@ const Contact: React.FC = () => {
                     </motion.div>
                   ) : (
                     <form onSubmit={handleSubmit} className='space-y-4'>
+                      {submitError ? (
+                        <p
+                          className='text-sm text-destructive rounded-md border border-destructive/30 bg-destructive/10 px-3 py-2'
+                          role='alert'
+                        >
+                          {submitError}
+                        </p>
+                      ) : null}
                       <div className='space-y-2'>
                         <Label htmlFor='name'>Name</Label>
                         <Input
