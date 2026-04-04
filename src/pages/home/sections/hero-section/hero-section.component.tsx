@@ -2,8 +2,7 @@ import React from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { createQuickStats } from './constants';
-import { scrollToProjects } from './utils';
-import { BackgroundEffects, HeroContent, ProfileImage, ScrollIndicator } from './components';
+import { BackgroundEffects, HeroContent, ProfileImage } from './components';
 
 import type { HeroSectionProps } from './types';
 
@@ -33,8 +32,6 @@ const HeroSection: React.FC<HeroSectionProps> = ({ inView }) => {
 
           <ProfileImage inView={inView} alt={t('hero.name')} />
         </div>
-
-        <ScrollIndicator inView={inView} label={t('hero.scroll')} onClick={scrollToProjects} />
       </div>
 
       {/* CSS for gradient animation */}

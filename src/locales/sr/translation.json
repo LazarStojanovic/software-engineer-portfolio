@@ -1,7 +1,7 @@
 {
   "app": {
     "title": "Lazar Stojanović - Softver Inženjer",
-    "description": "Softver Inženjer sa 5+ godina iskustva u React, Angular i TypeScript."
+    "description": "Softver Inženjer sa 6+ godina iskustva u React, Angular i TypeScript."
   },
   "common": {
     "loading": "Učitavanje...",
@@ -31,12 +31,11 @@
     "valueProp": "Gradim i vodim frontend timove koji isporučuju kvalitetne proizvode.",
     "tagline": "Ne samo da kodiram—ko-pilotujem. Koristim AI za brži, bolji i pametniji razvoj.",
     "subtitle": "Specijalizovan za React, Angular i TypeScript. Strastven za mentorstvo i vođenje timova.",
-    "credibility": "5+ godina · Trenutno u Symphony · Prethodno HTEC Group",
+    "credibility": "6+ godina · Trenutno u Symphony · Prethodno HTEC Group",
     "cta": {
       "primary": "Pogledaj radove",
       "secondary": "Kontaktiraj me"
-    },
-    "scroll": "Skroluj za više"
+    }
   },
   "impactMetrics": {
     "title": "Karijera na jedan pogled",
@@ -486,7 +485,7 @@
     }
   },
   "experience": {
-    "teaser": "5+ godina izgradnje produkcijskih web aplikacija",
+    "teaser": "6+ godina izgradnje produkcijskih web aplikacija",
     "description": "Od zdravstva do telekomunikacija, vodio sam timove i isporučivao proizvode koji su bitni.",
     "link": "Pogledaj punu istoriju",
     "backToHome": "Nazad na početnu",

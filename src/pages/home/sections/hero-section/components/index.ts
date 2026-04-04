@@ -7,5 +7,4 @@ export { default as ValueProposition } from './value-proposition';
 export { default as CTAButtons } from './cta-buttons';
 export { default as QuickStats } from './quick-stats';
 export { default as ProfileImage } from './profile-image';
-export { default as ScrollIndicator } from './scroll-indicator';
 export { default as HeroContent } from './hero-content';

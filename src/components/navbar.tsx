@@ -69,10 +69,10 @@ const Navbar: React.FC = () => {
         animate={{ y: 0 }}
         transition={{ duration: prefersReducedMotion ? 0 : 0.3 }}
         className={cn(
-          'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
+          'fixed top-0 left-0 right-0 z-[100] transition-all duration-300',
           isScrolled
             ? 'bg-background/80 backdrop-blur-md border-b border-border shadow-soft'
-            : 'bg-transparent'
+            : 'bg-transparent max-md:bg-background/90 max-md:backdrop-blur-md max-md:border-b max-md:border-border/50'
         )}
       >
         <div className='container-max section-padding'>
@@ -192,7 +192,7 @@ const Navbar: React.FC = () => {
                 animate={{ opacity: 1, height: 'auto' }}
                 exit={{ opacity: 0, height: 0 }}
                 transition={{ duration: prefersReducedMotion ? 0 : 0.2 }}
-                className='md:hidden overflow-hidden border-t border-border'
+                className='md:hidden overflow-hidden border-t border-border bg-background shadow-[0_8px_30px_-8px_rgba(0,0,0,0.12)] dark:shadow-[0_8px_30px_-8px_rgba(0,0,0,0.4)]'
               >
                 <div className='py-4 space-y-2'>
                   {navItems.map(item => (
@@ -223,7 +223,7 @@ const Navbar: React.FC = () => {
                 animate={{ opacity: 1, height: 'auto' }}
                 exit={{ opacity: 0, height: 0 }}
                 transition={{ duration: prefersReducedMotion ? 0 : 0.2 }}
-                className='md:hidden overflow-hidden border-t border-border'
+                className='md:hidden overflow-hidden border-t border-border bg-background shadow-[0_8px_30px_-8px_rgba(0,0,0,0.12)] dark:shadow-[0_8px_30px_-8px_rgba(0,0,0,0.4)]'
               >
                 <div className='py-4 space-y-2'>
                   {languages.map(lang => (

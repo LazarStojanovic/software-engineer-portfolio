@@ -26,12 +26,6 @@ describe('HeroSection', () => {
     expect(image).toBeInTheDocument();
   });
 
-  it('renders scroll indicator', () => {
-    render(<HeroSection inView={true} />);
-    const scrollButton = screen.getByRole('button', { hidden: true });
-    expect(scrollButton).toBeInTheDocument();
-  });
-
   it('applies correct section classes', () => {
     const { container } = render(<HeroSection inView={true} />);
     const section = container.querySelector('section');

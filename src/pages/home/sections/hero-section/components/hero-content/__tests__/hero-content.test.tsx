@@ -21,7 +21,7 @@ describe('HeroContent', () => {
     quickStats: [
       {
         icon: Mail,
-        value: '5+',
+        value: '6+',
         label: 'Years',
       },
     ],
@@ -43,7 +43,7 @@ describe('HeroContent', () => {
 
   it('renders quick stats', () => {
     render(<HeroContent {...defaultProps} />);
-    expect(screen.getByText('5+')).toBeInTheDocument();
+    expect(screen.getByText('6+')).toBeInTheDocument();
     expect(screen.getByText('Years')).toBeInTheDocument();
   });
 

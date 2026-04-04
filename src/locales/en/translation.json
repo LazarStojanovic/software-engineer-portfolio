@@ -1,7 +1,7 @@
 {
   "app": {
     "title": "Lazar Stojanović - Software Engineer",
-    "description": "Software Engineer with 5+ years of experience in React, Angular, and TypeScript."
+    "description": "Software Engineer with 6+ years of experience in React, Angular, and TypeScript."
   },
   "common": {
     "loading": "Loading...",
@@ -31,12 +31,11 @@
     "valueProp": "I build and lead frontend teams that deliver high-quality products.",
     "tagline": "I don't just code—I co-pilot. Leveraging AI to build faster, better, and smarter.",
     "subtitle": "Specializing in React, Angular, and TypeScript. Passionate about mentoring and team leadership.",
-    "credibility": "5+ years · Currently at Symphony · Previously HTEC Group",
+    "credibility": "6+ years · Currently at Symphony · Previously HTEC Group",
     "cta": {
       "primary": "See my work",
       "secondary": "Let's talk"
-    },
-    "scroll": "Scroll to explore"
+    }
   },
   "impactMetrics": {
     "title": "Career at a Glance",
@@ -464,7 +463,7 @@
     }
   },
   "experience": {
-    "teaser": "5+ years building production web applications",
+    "teaser": "6+ years building production web applications",
     "description": "From healthcare to telecommunications, I've led teams and shipped products that matter.",
     "link": "View full timeline",
     "backToHome": "Back to Home",
