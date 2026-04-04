@@ -527,7 +527,12 @@
   },
   "contact": {
     "headline": "Hajde da napravimo nešto odlično.",
-    "cta": "Kontaktiraj me"
+    "cta": "Kontaktiraj me",
+    "errors": {
+      "notConfigured": "Kontakt forma nije podešena. Dodaj EmailJS ključeve u okruženje.",
+      "sendFailed": "Poruka nije poslata. Pokušaj ponovo ili mi piši direktno na email.",
+      "rateLimited": "Sačekaj minut pre slanja nove poruke iz ovog pregledača."
+    }
   },
   "footer": {
     "copyright": "© 2025 Lazar Stojanović",
