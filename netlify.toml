@@ -4,6 +4,10 @@
 
 [build.environment]
   NODE_VERSION = "18"
+  # Netlify expects comma-separated lists (not JSON). These are public client-side EmailJS IDs.
+  SECRETS_SCAN_OMIT_KEYS = "VITE_EMAILJS_PUBLIC_KEY,VITE_EMAILJS_SERVICE_ID,VITE_EMAILJS_TEMPLATE_ID"
+  # Build output always inlines VITE_*; exclude bundle paths if OMIT_KEYS alone is not enough.
+  SECRETS_SCAN_OMIT_PATHS = "dist/**"
 
 # SPA redirect rules are handled by _redirects file
 # Remove this section to avoid conflicts
