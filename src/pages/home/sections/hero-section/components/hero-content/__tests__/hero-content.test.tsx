@@ -18,10 +18,11 @@ describe('HeroContent', () => {
     primaryCTAHref: '/projects',
     secondaryCTALabel: 'Contact',
     secondaryCTAHref: '/contact',
+    cvCTALabel: 'Download CV',
     quickStats: [
       {
         icon: Mail,
-        value: '5+',
+        value: '6+',
         label: 'Years',
       },
     ],
@@ -39,11 +40,12 @@ describe('HeroContent', () => {
     render(<HeroContent {...defaultProps} />);
     expect(screen.getByRole('link', { name: /view projects/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /contact/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /download cv/i })).toBeInTheDocument();
   });
 
   it('renders quick stats', () => {
     render(<HeroContent {...defaultProps} />);
-    expect(screen.getByText('5+')).toBeInTheDocument();
+    expect(screen.getByText('6+')).toBeInTheDocument();
     expect(screen.getByText('Years')).toBeInTheDocument();
   });
 

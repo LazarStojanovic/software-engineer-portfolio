@@ -10,13 +10,13 @@ expect.extend(toHaveNoViolations);
 describe('QuickStat', () => {
   const mockStat = {
     icon: Mail,
-    value: '5+',
+    value: '6+',
     label: 'Years',
   };
 
   it('renders stat value and label', () => {
     render(<QuickStat stat={mockStat} index={0} inView={true} />);
-    expect(screen.getByText('5+')).toBeInTheDocument();
+    expect(screen.getByText('6+')).toBeInTheDocument();
     expect(screen.getByText('Years')).toBeInTheDocument();
   });
 
@@ -28,7 +28,7 @@ describe('QuickStat', () => {
 
   it('applies correct styling classes', () => {
     render(<QuickStat stat={mockStat} index={0} inView={true} />);
-    const statElement = screen.getByText('5+');
+    const statElement = screen.getByText('6+');
     const flexContainer = statElement.closest('.flex.items-center');
     expect(flexContainer).toBeInTheDocument();
     expect(flexContainer).toHaveClass('flex', 'items-center', 'gap-3');

@@ -9,7 +9,7 @@ interface ErrorFallbackProps {
 
 const ErrorFallback: React.FC<ErrorFallbackProps> = ({ error, resetErrorBoundary }) => {
   return (
-    <div className='min-h-screen flex items-center justify-center bg-white dark:bg-neutral-950'>
+    <div className='min-h-screen flex items-center justify-center bg-background dark:bg-neutral-950'>
       <div className='text-center max-w-md mx-auto p-8'>
         <div className='w-16 h-16 bg-red-100 dark:bg-red-900/20 rounded-full flex items-center justify-center mx-auto mb-6'>
           <AlertTriangle className='w-8 h-8 text-red-600' />

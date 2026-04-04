@@ -107,14 +107,14 @@
    ============================================================================= */
 
 :root {
-  /* Core semantic colors - warm white with slate undertones */
-  --background: 210 20% 99%;
+  /* Core semantic colors - cool gray canvas, soft surfaces (not flat white) */
+  --background: 220 16% 95%;
   --foreground: 222 47% 11%;
 
-  /* Interactive surfaces */
-  --card: 0 0% 100%;
+  /* Interactive surfaces - elevated from canvas */
+  --card: 220 18% 98%;
   --card-foreground: 222 47% 11%;
-  --popover: 0 0% 100%;
+  --popover: 220 18% 98%;
   --popover-foreground: 222 47% 11%;
 
   /* Brand colors - Amber */
@@ -122,16 +122,16 @@
   --primary-foreground: 26 83% 14%;
 
   /* UI colors */
-  --secondary: 214 32% 96%;
+  --secondary: 220 14% 92%;
   --secondary-foreground: 222 47% 11%;
-  --muted: 214 32% 96%;
-  --muted-foreground: 215 16% 47%;
-  --accent: 214 32% 96%;
+  --muted: 220 14% 92%;
+  --muted-foreground: 215 16% 42%;
+  --accent: 220 14% 92%;
   --accent-foreground: 222 47% 11%;
 
   /* Form elements */
-  --border: 214 32% 91%;
-  --input: 214 32% 91%;
+  --border: 220 13% 86%;
+  --input: 220 13% 86%;
   --ring: 38 92% 50%;
 
   /* Status colors */
@@ -183,6 +183,10 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+  }
+
+  html.light {
+    color-scheme: light;
   }
 
   html.dark {

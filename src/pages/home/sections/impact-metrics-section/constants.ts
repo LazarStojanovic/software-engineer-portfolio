@@ -18,7 +18,7 @@ import type { Metric, Industry } from './types';
 export const createMetrics = (t: TFunction): Metric[] => [
   {
     icon: Calendar,
-    value: 5,
+    value: 6,
     suffix: '+',
     label: t('impactMetrics.years'),
     color: 'bg-primary/10',

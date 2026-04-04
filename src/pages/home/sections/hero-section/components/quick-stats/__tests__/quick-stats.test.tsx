@@ -11,7 +11,7 @@ describe('QuickStats', () => {
   const mockStats = [
     {
       icon: Mail,
-      value: '5+',
+      value: '6+',
       label: 'Years',
     },
     {
@@ -23,7 +23,7 @@ describe('QuickStats', () => {
 
   it('renders all stats', () => {
     render(<QuickStats stats={mockStats} inView={true} />);
-    expect(screen.getByText('5+')).toBeInTheDocument();
+    expect(screen.getByText('6+')).toBeInTheDocument();
     expect(screen.getByText('Years')).toBeInTheDocument();
     expect(screen.getByText('10+')).toBeInTheDocument();
     expect(screen.getByText('Projects')).toBeInTheDocument();

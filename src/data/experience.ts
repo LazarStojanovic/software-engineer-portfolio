@@ -53,7 +53,7 @@ export const experiences: ExperienceItem[] = [
 
 // Career statistics for the stats banner
 export const careerStats = {
-  yearsOfExperience: 5,
+  yearsOfExperience: 6,
   companiesWorked: 3,
   projectsDelivered: 11,
   teamSizeLed: 8,

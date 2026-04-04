@@ -12,6 +12,7 @@ describe('CTAButtons', () => {
     primaryHref: '/projects',
     secondaryLabel: 'Contact',
     secondaryHref: '/contact',
+    cvLabel: 'Download CV',
   };
 
   it('renders primary CTA button with correct label and href', () => {
@@ -40,10 +41,23 @@ describe('CTAButtons', () => {
     expect(mailIcon).toBeInTheDocument();
   });
 
+  it('renders CV download link with href and download filename', () => {
+    render(<CTAButtons {...defaultProps} />);
+    const cvLink = screen.getByRole('link', { name: /download cv/i });
+    expect(cvLink).toHaveAttribute('href', '/cv/cv.pdf');
+    expect(cvLink).toHaveAttribute('download', 'Lazar_Stojanovic_CV.pdf');
+  });
+
   it('applies correct styling classes', () => {
     render(<CTAButtons {...defaultProps} />);
     const container = screen.getByRole('link', { name: /view projects/i }).closest('div');
-    expect(container).toHaveClass('flex', 'flex-col', 'sm:flex-row');
+    expect(container).toHaveClass(
+      'flex',
+      'flex-col',
+      'sm:flex-row',
+      'sm:flex-nowrap',
+      'sm:items-center'
+    );
   });
 
   it('has no accessibility violations', async () => {
