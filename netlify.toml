@@ -4,6 +4,8 @@
 
 [build.environment]
   NODE_VERSION = "18"
+  # Omit public EmailJS VITE_* keys from secrets scan (inlined in client bundle)
+  SECRETS_SCAN_OMIT_KEYS = '["VITE_EMAILJS_SERVICE_ID", "VITE_EMAILJS_TEMPLATE_ID", "VITE_EMAILJS_PUBLIC_KEY"]'
 
 # SPA redirect rules are handled by _redirects file
 # Remove this section to avoid conflicts
