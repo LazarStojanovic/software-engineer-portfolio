@@ -14,6 +14,7 @@ import type { FeaturedProjectCardProps } from './types';
 const FeaturedProjectCard: React.FC<FeaturedProjectCardProps> = ({
   project,
   title,
+  role,
   problem,
   isAIFirst,
   inView,
@@ -46,7 +47,7 @@ const FeaturedProjectCard: React.FC<FeaturedProjectCardProps> = ({
             />
 
             <div className='p-8 flex flex-col justify-center'>
-              <ProjectBadges role={project.role} isAIFirst={isAIFirst} />
+              <ProjectBadges role={role} isAIFirst={isAIFirst} />
 
               <CardTitle className='text-2xl md:text-3xl mb-3 group-hover:text-primary transition-colors'>
                 {title}

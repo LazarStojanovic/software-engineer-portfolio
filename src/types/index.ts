@@ -149,19 +149,12 @@ export interface ExperienceHighlight {
   icon?: string;
 }
 
-// Experience timeline item
+// Experience timeline item (copy lives in i18n under experience.items.{id})
 export interface ExperienceItem {
   id: string;
   company: string;
-  role: string;
-  period: string;
-  location: string;
-  description: string;
-  achievements: string[];
   technologies: string[];
   employmentType: 'full-time' | 'contract';
-  highlights: ExperienceHighlight[];
   keyProjects?: string[];
-  teamContext?: string;
   isCurrent?: boolean;
 }

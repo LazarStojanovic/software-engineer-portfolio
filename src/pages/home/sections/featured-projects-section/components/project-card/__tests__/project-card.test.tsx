@@ -20,6 +20,7 @@ describe('ProjectCard', () => {
   const defaultProps = {
     project: mockProject,
     title: 'Test Project',
+    role: 'Frontend Lead',
     problem: 'Test problem description',
     isAIFirst: false,
     index: 0,

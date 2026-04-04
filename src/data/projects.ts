@@ -1,53 +1,63 @@
 import type { CaseStudy, FeaturedProject } from '@/types';
 
 export const caseStudies: CaseStudy[] = [
-  // Symphony - AI Banking Initiative
+  // Symphony - AI-driven finance forecast (ongoing)
   {
     id: '0',
-    slug: 'ai-banking-platform',
-    title: 'Enterprise AI Model Training Platform for Banking',
+    slug: 'ai-finance-forecast',
+    title: 'AI-Driven Finance Forecast Application',
     role: 'Frontend Lead',
     duration: 'Oct 2025 - Present',
     company: 'Symphony',
     context:
-      "Spearheading Symphony's strategic AI-first initiative to deliver next-generation banking solutions. Leading dual-track development: a sophisticated AI model training platform for enterprise banking clients and a company-wide unified design system.",
+      'Leading frontend work on an AI-driven finance forecasting product that helps enterprise users interpret signals and projections with clarity. Starting the same month my prior Symphony financial-platform engagement wrapped, I focused on a cohesive Angular experience while standing up shared UI infrastructure the wider organization could adopt.',
     problem:
-      'Enterprise banking clients required a robust platform capable of orchestrating complex ML workflows while adhering to stringent financial regulatory requirements. Symphony also identified the need for a centralized design system to ensure brand consistency and accelerate delivery across all product lines.',
+      'Forecasting workflows needed a dependable, consistent UI layer. Without a documented PrimeNG-based library and Storybook catalog, teams risked one-off screens, uneven accessibility, and repeated rework as the product and adjacent initiatives evolved.',
     approach: [
-      'Architected scalable monorepo infrastructure enabling shared code reuse and independent deployment pipelines',
-      'Pioneered AI-augmented development workflow using Cursor, significantly accelerating delivery velocity',
-      'Sole architect and developer of enterprise-grade UI component library built on PrimeNG primitives',
-      'Established comprehensive design system patterns driving cross-project visual and functional consistency',
-      'Implemented rigorous quality standards ensuring architectural coherence across the component ecosystem',
+      'Tasked with establishing a PrimeNG-grounded UI library documented in Storybook so patterns, states, and usage stayed discoverable for design and engineering',
+      'Shipped that library alongside the forecast application I bootstrapped, then saw it reused on another project I set up and on additional Symphony codebases I did not own—validating the investment in shared primitives',
+      'Backed critical UI with Jest to protect regressions in financially sensitive views',
+      'Used Cursor with Claude for faster implementation and refactors while keeping code review and standards as the gate for production quality',
+      'Ran day-to-day delivery and priorities in Linear with product and engineering stakeholders',
     ],
     technicalDecisions: [
       {
-        decision: 'Latest Angular with standalone components',
+        decision: 'Angular with PrimeNG for the product shell',
         rationale:
-          'Modern Angular provides excellent TypeScript integration, signals for reactivity, and enterprise-grade tooling',
+          'Aligns with enterprise expectations, strong TypeScript ergonomics, and a component set suited to dense financial UIs',
       },
       {
-        decision: 'AI-first development with Cursor',
+        decision: 'Storybook as the UI library front door',
         rationale:
-          'Cursor AI accelerates development velocity while maintaining code quality through intelligent suggestions',
+          'Gives a living catalog for PrimeNG-based components, speeds design–dev feedback, and supports reuse outside a single repo',
       },
       {
-        decision: 'PrimeNG-based UI library',
-        rationale: `PrimeNG offers comprehensive enterprise components that can be customized for Symphony's design system`,
+        decision: 'Jest for unit and integration coverage',
+        rationale:
+          'Forecasting surfaces need predictable behavior; automated tests catch regressions early',
       },
       {
-        decision: 'Monorepo architecture',
+        decision: 'Linear for execution tracking',
         rationale:
-          'Enables shared code between AI platform and UI library while maintaining independent deployment pipelines',
+          'Keeps cross-team scope, bugs, and milestones visible as multiple projects consume the same library',
       },
     ],
     outcomes: [
-      { metric: 'Scope', value: '2 Projects', description: 'AI Platform + UI Library' },
-      { metric: 'UI Library', value: 'Solo Lead', description: 'Sole developer' },
-      { metric: 'Approach', value: 'AI-First', description: 'Cursor-powered development' },
-      { metric: 'Impact', value: 'Company-wide', description: 'Library reused across projects' },
+      { metric: 'Library', value: 'Storybook', description: 'PrimeNG-based catalog' },
+      { metric: 'Reuse', value: 'Multi-project', description: 'My apps + other teams' },
+      { metric: 'Quality', value: 'Jest', description: 'Test-backed UI' },
+      { metric: 'Delivery', value: 'Linear', description: 'Aligned roadmap' },
     ],
-    techStack: ['Angular', 'TypeScript', 'Tailwind CSS', 'PrimeNG', 'Cursor AI', 'Monorepo', 'Nx'],
+    techStack: [
+      'Angular',
+      'PrimeNG',
+      'Storybook',
+      'Jest',
+      'TypeScript',
+      'Cursor',
+      'Claude',
+      'Linear',
+    ],
   },
 
   // Symphony - Financial Platform (completed)
@@ -59,7 +69,7 @@ export const caseStudies: CaseStudy[] = [
     duration: 'Apr 2025 - Oct 2025',
     company: 'Symphony',
     context:
-      'Led frontend development for a mission-critical financial services platform serving enterprise clients with complex data visualization and regulatory compliance requirements.',
+      "Led frontend development for a mission-critical financial services platform serving enterprise clients with complex data visualization and regulatory compliance requirements. The engagement concluded in October 2025, when I moved to Symphony's AI-driven finance forecasting initiative.",
     problem:
       'Financial institutions required a high-performance platform capable of processing and visualizing complex financial datasets while ensuring strict regulatory compliance and audit trail capabilities.',
     approach: [

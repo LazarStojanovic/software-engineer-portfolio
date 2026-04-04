@@ -20,7 +20,7 @@ const Experience: React.FC = () => {
         <title>
           {t('nav.experience')} - {t('hero.name')}
         </title>
-        <meta name='description' content='Professional experience and career timeline' />
+        <meta name='description' content={t('experience.metaDescription')} />
       </Helmet>
 
       <div className='min-h-screen pt-24 pb-16 bg-background'>

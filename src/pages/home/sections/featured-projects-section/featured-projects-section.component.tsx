@@ -3,7 +3,12 @@ import { useTranslation } from 'react-i18next';
 
 import { featuredProjects } from '@/data/projects';
 
-import { getTranslatedTitle, getTranslatedProblem, isAIFirstProject } from './utils';
+import {
+  getTranslatedTitle,
+  getTranslatedRole,
+  getTranslatedProblem,
+  isAIFirstProject,
+} from './utils';
 import { SectionHeader, FeaturedProjectCard, ProjectCard } from './components';
 
 import type { FeaturedProjectsSectionProps } from './types';
@@ -28,6 +33,7 @@ const FeaturedProjectsSection: React.FC<FeaturedProjectsSectionProps> = ({ inVie
         <FeaturedProjectCard
           project={featuredProject}
           title={getTranslatedTitle(t, featuredProject.id)}
+          role={getTranslatedRole(t, featuredProject.id)}
           problem={getTranslatedProblem(t, featuredProject.id)}
           isAIFirst={isAIFirstProject(featuredProject.id)}
           inView={inView}
@@ -42,6 +48,7 @@ const FeaturedProjectsSection: React.FC<FeaturedProjectsSectionProps> = ({ inVie
               key={project.id}
               project={project}
               title={getTranslatedTitle(t, project.id)}
+              role={getTranslatedRole(t, project.id)}
               problem={getTranslatedProblem(t, project.id)}
               isAIFirst={isAIFirstProject(project.id)}
               index={index}

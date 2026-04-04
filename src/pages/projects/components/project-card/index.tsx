@@ -35,6 +35,8 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
   const prefersReducedMotion = useReducedMotion();
   const isConcurrent = isConcurrentCompany(project.company);
   const { start, end } = formatDuration(project.duration);
+  const endLabel = end === 'Present' ? t('projects.timeline.present') : end;
+  const roleLabel = t(`projects.caseStudies.${project.id}.role`);
 
   const translated = useMemo<TranslatedProject>(
     () => ({
@@ -94,9 +96,9 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
         <CardHeaderContent
           title={translated.title}
           company={project.company ?? ''}
-          role={project.role}
+          role={roleLabel}
           start={start}
-          end={end}
+          end={endLabel}
           techStack={project.techStack}
           globalIndex={globalIndex}
           isExpanded={isExpanded}

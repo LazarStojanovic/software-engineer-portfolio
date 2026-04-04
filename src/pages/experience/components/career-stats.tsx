@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { Calendar, Briefcase, Users, GraduationCap, MessageSquare, Building2 } from 'lucide-react';
 
 import { useReducedMotion } from '../hooks';
-import { careerStats } from '@/data/experience';
+import { careerIndustryKeys, careerStats } from '@/data/experience';
 
 interface StatItemProps {
   icon: React.ReactNode;
@@ -108,12 +108,12 @@ const CareerStats: React.FC = () => {
         className='mt-4 flex flex-wrap items-center gap-2'
       >
         <span className='text-sm text-muted-foreground'>{t('experience.stats.industries')}:</span>
-        {careerStats.industries.map(industry => (
+        {careerIndustryKeys.map(key => (
           <span
-            key={industry}
+            key={key}
             className='px-3 py-1 text-xs font-medium rounded-full bg-muted text-muted-foreground'
           >
-            {industry}
+            {t(`impactMetrics.industryList.${key}`)}
           </span>
         ))}
       </motion.div>
